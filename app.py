@@ -18,7 +18,7 @@ def home():
     try:
         conn = mysql.connect()
         cursor = conn.cursor()
-        cursor.execute("SELECT 'DB Connected Successfully 🔥'")
+        cursor.execute("SELECT 'DB Connected Successfullaay 🔥'")
         result = cursor.fetchone()
         return result[0]
     except Exception as e:
